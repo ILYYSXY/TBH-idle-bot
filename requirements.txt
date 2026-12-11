@@ -1,0 +1,7 @@
+# TBH 挂机脚本依赖
+# Python 3.8+ （本机已装 3.13）
+opencv-python>=4.8.0
+PyAutoGUI>=0.9.54
+pywin32>=306
+Pillow>=10.0.0
+numpy>=1.24.0
